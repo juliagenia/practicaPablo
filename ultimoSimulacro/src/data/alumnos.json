@@ -1,0 +1,45 @@
+{
+"curso": {
+"materia": "Programación Web 2",
+"año": 2026,
+"cuatrimestre": 1
+},
+"alumnos": [
+{
+"id": "LEG-1001",
+"nombre": "Valentina",
+"apellido": "Rojas",
+"foto": "https://api.dicebear.com/7.x/avataaars/svg?seed=Valentina",
+"notas": [9, 8, 10]
+},
+{
+"id": "LEG-1002",
+"nombre": "Tomás",
+"apellido": "Gutiérrez",
+"foto": "https://api.dicebear.com/7.x/avataaars/svg?seed=Tomas",
+"notas": [6, 5, 7]
+},
+{
+"id": "LEG-1003",
+"nombre": "Camila",
+"apellido": "Sosa",
+"foto": "https://api.dicebear.com/7.x/avataaars/svg?seed=Guillermina",
+
+"notas": [4, 2, 5]
+},
+{
+"id": "LEG-1004",
+"nombre": "Federico",
+"apellido": "López",
+"foto": "https://api.dicebear.com/7.x/avataaars/svg?seed=Federico",
+"notas": [8, 7, 9]
+},
+{
+"id": "LEG-1005",
+"nombre": "Sofía",
+"apellido": "Martínez",
+"foto": "https://api.dicebear.com/7.x/avataaars/svg?seed=Sofia",
+"notas": [7, 7, 9]
+}
+]
+}

@@ -1,0 +1,29 @@
+{
+"cotizaciones": [
+{
+"vehiculoId": 101,
+"servicios": [
+{ "id": "s1", "nombre": "Escaneo Electrónico (OBDeleven)", "precio":
+25000 },
+{ "id": "s2", "nombre": "Mantenimiento: Correa de Distribución", "precio":
+380000 },
+{ "id": "s3", "nombre": "Service Oficial 15.000 km", "precio": 195000 }
+]
+},
+{
+"vehiculoId": 102,
+"servicios": [
+{ "id": "s4", "nombre": "Cambio de Aceite y Filtros", "precio": 85000 },
+{ "id": "s5", "nombre": "Alineación y Balanceo", "precio": 35000 },
+{ "id": "s6", "nombre": "Revisión Pre-VTV", "precio": 15000 }
+]
+},
+{
+"vehiculoId": 103,
+"servicios": [
+{ "id": "s7", "nombre": "Service Completo 10.000 km", "precio": 145000 },
+{ "id": "s8", "nombre": "Cambio de Pastillas de Freno", "precio": 95000 }
+]
+}
+]
+}

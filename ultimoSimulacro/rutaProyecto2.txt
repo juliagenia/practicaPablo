@@ -1,0 +1,22 @@
+C:\Users\gemin\OneDrive\Escritorio\practica\ultimoSimulacro
+
+
+
+C:\Users\gemin\OneDrive\Escritorio\practica\ultimoSimulacro\src\data\logoInstituto.png
+
+
+
+
+
+Si la imagen está en src/assets/..., debes importarla explícitamente en el componente:
+
+jsx
+import logo from "../assets/data/logo.png";
+Y luego usar:
+
+jsx
+<img src={logo} alt="Logo Cine" className="h-10 w-auto" />
+Si la imagen está en la carpeta public, no se importa. Se referencia directamente con una ruta absoluta:
+
+jsx
+<img src="/logo.png" alt="Logo Cine" className="h-10 w-auto" />

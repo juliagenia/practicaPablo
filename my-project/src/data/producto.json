@@ -1,0 +1,54 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Notebook Dell Inspiron 15",
+      "precioBase": 750000,
+      "imagen": "https://a-static.mlcdn.com.br/1500x1500/notebook-dell-inspiron-15-intel-core-i5-16gb-512gb-ssd-156-full-hd-windows-11-i15-i1100-a58pf/magazineluiza/236820000/8a1b657637d6df0ec2c6972ee1538380.jpg",
+      "descripcion": "Notebook Dell Inspiron de 15.6'' con procesador Intel Core i7, 16GB RAM y SSD de 512GB."
+    },
+    {
+      "id": 2,
+      "nombre": "PC Gamer Ryzen 5",
+      "precioBase": 1200000,
+      "imagen": "https://images4.kabum.com.br/produtos/fotos/sync_mirakl/496964/PC-Gamer-AMD-Ryzen-5-5600g-16GB-RAM-Radeon-Vega-7-SSD-480GB-Linux_1731504034_gg.jpg",
+      "descripcion": "PC Gamer con procesador Ryzen 5 5600X, tarjeta gráfica RTX 3060, 16GB RAM y SSD NVMe de 1TB."
+    },
+    {
+      "id": 3,
+      "nombre": "Monitor Samsung Odyssey 27''",
+      "precioBase": 350000,
+      "imagen": "https://img.terabyteshop.com.br/produto/g/monitor-gamer-samsung-odyssey-g5-27-pol-va-curvo-qhd-1ms-165hz-hdr10-freesync-hdmidp-ls27cg552elmzd_238389.jpg",
+      "descripcion": "Monitor curvo Samsung Odyssey de 27 pulgadas, resolución QHD, 165Hz y 1ms de respuesta."
+    },
+    {
+      "id": 4,
+      "nombre": "Teclado Mecánico HyperX Alloy",
+      "precioBase": 95000,
+      "imagen": "https://images9.kabum.com.br/produtos/fotos/105009/teclado-mecanico-gamer-hyperx-alloy-origins-core-rgb-hx-kb7rdx-br_1574693479_gg.jpg",
+      "descripcion": "Teclado mecánico HyperX Alloy con switches Red, retroiluminación RGB y estructura metálica."
+    },
+    {
+      "id": 5,
+      "nombre": "Tablet Apple iPad Air",
+      "precioBase": 600000,
+      "imagen": "https://www.resetdigitale.it/128488-large_default/apple-ipad-air-5-2022-256gb-wifi-blue.jpg",
+      "descripcion": "Tablet Apple iPad Air con pantalla Liquid Retina de 10.9'', chip M1, 8GB RAM y compatibilidad con Apple Pencil."
+    },
+    {
+      "id": 6,
+      "nombre": "Impresora Multifunción HP DeskJet",
+      "precioBase": 85000,
+      "imagen": "https://officemax.vtexassets.com/arquivos/ids/1403229-800-auto?v=638374006810600000&width=800&height=auto&aspect=true",
+      "descripcion": "Impresora multifunción HP DeskJet a color con escáner y Wi-Fi integrado, ideal para uso doméstico."
+    },
+    {
+      "id": 7,
+      "nombre": "Placa de Video NVIDIA RTX 4070",
+      "precioBase": 950000,
+      "imagen": "https://images3.kabum.com.br/produtos/fotos/447453/placa-de-video-rtx-4070-ventus-msi-nvidia-geforce-12-gb-gddr6x_1680815376_gg.jpg",
+      "descripcion": "Placa de video NVIDIA RTX 4070 con 12GB GDDR6X, ray tracing y DLSS 3 para gaming extremo."
+    }
+  ]
+}
+

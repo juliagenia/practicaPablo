@@ -1,0 +1,27 @@
+{
+"vehiculos": [
+{
+"id": 101,
+"marca": "Volkswagen",
+"modelo": "SURAN Highline",
+"anio": 2025,
+"img": "https://http2.mlstatic.com/D_NQ_NP_746786-MLA110711749913_042026-O.webp"
+},
+{
+"id": 102,
+"marca": "Ford",
+"modelo": "Fiesta",
+"anio": 2018,
+
+"img": "https://images.hgmsites.net/lrg/2018-ford-fiesta-st-hatch-angular-front-exterior-view_100638256_l.jpg"
+
+},
+{
+"id": 103,
+"marca": "Peugeot",
+"modelo": "208",
+"anio": 2024,
+"img": "https://cdn.motor1.com/images/mgl/y2PRoY/s3/2024-peugeot-208-facelift.jpg"
+}
+]
+}

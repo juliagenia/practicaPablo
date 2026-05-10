@@ -1,0 +1,107 @@
+PROGRAMACION WEB 2
+Profesor: Pablo Aronna - 8 Mayo 2026
+Simulacro 4 que yo nombre simulacro3
+
+Profesor: Pablo Aronna - Mayo 2026
+Simulacro 4: Cotizador de Taller Mecánico
+Contexto: Un taller de servicio automotor necesita una SPA (Single Page Application)
+para que sus clientes puedan autogestionar el presupuesto de su mantenimiento. El
+sistema debe mostrar un catálogo de vehículos, permitir seleccionar uno y, en base a esa
+elección, desplegar los servicios específicos disponibles para ese modelo, permitiendo
+agendar un único servicio.
+1. Requerimientos de Estructura
+• Header: Un logo del taller y el título "Sistema de Autogestión de Turnos".
+• Cuerpo (Main) - Flujo de 2 pasos:
+◦ Paso 1 (Selección de Vehículo): Una grilla con los vehículos cargados en
+el sistema (mostrar imagen, marca, modelo y año).
+◦ Paso 2 (Selección de Servicio): Al elegir un vehículo, la grilla anterior se
+oculta (o se reduce a una tarjeta de resumen en la parte superior) y se
+despliega una lista de servicios disponibles exclusivos para ese modelo.
+• Footer: Texto centrado: "© 2026 Motors - Instituto Superior Santa Rosa de
+Calamuchita".
+2. Interacción y Lógica de Negocio
+• Gestión de Estados (useState): * Un estado para el vehículo seleccionado
+(vehiculoSeleccionado).
+◦ Un estado para el servicio seleccionado (servicioSeleccionado).
+• Cruce de Datos (Lógica de filtrado): Al seleccionar un vehículo (Paso 1), buscar
+en el segundo JSON para localizar el objeto que coincida con el vehiculoId y así
+extraer el array de servicios a renderizar.
+• Selección Única: En el Paso 2, se mostrarán los servicios en forma de tarjetas o
+botones. Solo se puede seleccionar un servicio a la vez. Si se hace clic en otro, la
+selección se reemplaza.
+• Renderizado Condicional (Estilos): * El servicio seleccionado debe destacarse
+visualmente (ej. borde azul, fondo de otro color).
+
+◦ Si no hay un vehículo seleccionado, el área de servicios no debe existir en el
+DOM.
+
+• Panel de Confirmación: En la parte inferior, si hay un servicio seleccionado, debe
+aparecer un recuadro que diga: "Presupuesto Confirmado: [Marca] [Modelo] -
+[Nombre del Servicio]. Total: $[Precio]" con un botón ficticio de "Agendar Turno".
+
+JSON de Datos
+1. vehiculos.json
+
+{
+"vehiculos": [
+{
+"id": 101,
+"marca": "Volkswagen",
+"modelo": "SURAN Highline",
+"anio": 2025,
+"img": "https://http2.mlstatic.com/D_NQ_NP_746786-
+MLA110711749913_042026-O.webp"
+},
+{
+"id": 102,
+"marca": "Ford",
+"modelo": "Fiesta",
+"anio": 2018,
+
+"img": "https://images.hgmsites.net/lrg/2018-ford-fiesta-st-hatch-angular-
+front-exterior-view_100638256_l.jpg"
+
+},
+{
+"id": 103,
+"marca": "Peugeot",
+"modelo": "208",
+"anio": 2024,
+"img": "https://cdn.motor1.com/images/mgl/y2PRoY/s3/2024-
+peugeot-208-facelift.jpg"
+}
+]
+}
+
+2. servicios.json
+
+{
+"cotizaciones": [
+{
+"vehiculoId": 101,
+"servicios": [
+{ "id": "s1", "nombre": "Escaneo Electrónico (OBDeleven)", "precio":
+25000 },
+{ "id": "s2", "nombre": "Mantenimiento: Correa de Distribución", "precio":
+380000 },
+{ "id": "s3", "nombre": "Service Oficial 15.000 km", "precio": 195000 }
+]
+},
+{
+"vehiculoId": 102,
+"servicios": [
+{ "id": "s4", "nombre": "Cambio de Aceite y Filtros", "precio": 85000 },
+{ "id": "s5", "nombre": "Alineación y Balanceo", "precio": 35000 },
+{ "id": "s6", "nombre": "Revisión Pre-VTV", "precio": 15000 }
+]
+},
+{
+"vehiculoId": 103,
+"servicios": [
+{ "id": "s7", "nombre": "Service Completo 10.000 km", "precio": 145000 },
+{ "id": "s8", "nombre": "Cambio de Pastillas de Freno", "precio": 95000 }
+]
+}
+]
+}
+--------------------------------------------------------------------------------------------------
